@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excersice 10</title>
+</head>
+<body>
+    <h1> This is a square function: </h1>
+<input type="number" id="numberInput" placeholder="Enter a number" />
+<button onclick="calculateSquare()">Enter</button>
+<p id= "result" ></p>
+<script>
+    function calculateSquare(){
+     const inputElement = document.getElementById("numberInput");
+     const resultElement = document.getElementById("result");
+     const number = parseFloat(inputElement.value);
+     if
+        (isNaN(number)) {
+            resultElement.textContent = "Please enter a valid number.";
+        } else {
+            const square = number * number;
+            resultElement.textContent = `The square of ${number} is ${square}.`;
+        }
+    }
+</script>
+</body>
+</html>
